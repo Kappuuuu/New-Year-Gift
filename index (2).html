@@ -1,0 +1,201 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Wifey Ka New Year</title><meta name="theme-color" content="#100817"><meta name="description" content="A little New Year surprise made with love">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;800&display=swap">
+<style>
+/* Layout: one centred screen per page, candlelit night, big tap targets */
+:root{color-scheme:dark;--bg:#100817;--card:#21102c;--fg:#fff1f5;--dim:#c5a9c9;--rose:#ff3158;--gold:#ffb3c1;--ink:#210611}
+body{background:radial-gradient(circle at 50% 0,var(--card),var(--bg) 70%) fixed var(--bg);color:var(--fg);font:16px/1.6 Nunito,system-ui,sans-serif;text-align:center}
+main{max-width:430px;margin:auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{display:flex;flex-direction:column;align-items:center;gap:16px;animation:in .5s}
+@keyframes in{from{transform:translateY(14px);opacity:.3}}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;color:var(--gold);margin:0;line-height:1.5;text-wrap:balance}
+p{margin:0}.dim,small{color:var(--dim)}
+button{font:800 16px Nunito,system-ui,sans-serif;border:0;border-radius:30px;padding:11px 24px;background:var(--rose);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.box{background:var(--card);border-radius:16px;padding:16px;width:100%;box-sizing:border-box}
+#dots{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums;margin-bottom:12px}
+.cake{position:relative;width:260px;height:250px;margin-top:20px}
+.half{position:absolute;inset:0;transition:transform 1s,opacity 1s}
+.half.l{clip-path:polygon(0 0,52% 0,45% 40%,55% 62%,47% 100%,0 100%)}
+.half.r{clip-path:polygon(52% 0,100% 0,100% 100%,47% 100%,55% 62%,45% 40%)}
+.broken .l{transform:translateX(-55px) rotate(-14deg);opacity:0}
+.broken .r{transform:translateX(55px) rotate(14deg);opacity:0}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px 14px 8px 8px}
+.t1{bottom:0;width:240px;height:90px;background:linear-gradient(var(--fg) 22%,var(--rose) 22%)}
+.t2{bottom:88px;width:180px;height:72px;background:linear-gradient(var(--fg) 25%,#e8537a 25%)}
+.candle{position:absolute;bottom:158px;width:44px;height:80px;padding:0;background:none;border-radius:8px}
+.candle:disabled{opacity:1}
+.candle::before{content:"";position:absolute;left:17px;bottom:0;width:10px;height:48px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--gold) 0 6px,var(--fg) 6px 12px)}
+.candle i{position:absolute;left:14px;bottom:50px;width:16px;height:24px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 70%,#fff,var(--gold) 45%,#ff7a2f);box-shadow:0 0 22px 7px #ffb34766;animation:flick .5s infinite alternate}
+.candle.out i{width:6px;left:19px;background:var(--dim);box-shadow:none;opacity:0;animation:smoke 1.2s}
+@keyframes flick{to{transform:scale(.86,1.1) rotate(4deg)}}
+@keyframes smoke{from{opacity:.8}to{opacity:0;transform:translateY(-30px) scale(2)}}
+.ph{display:grid;place-items:center;background:var(--bg);border:2px dashed var(--dim);border-radius:12px;color:var(--dim);padding:10px}
+.video{width:100%;max-width:260px;aspect-ratio:9/14;box-sizing:border-box}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
+.pol{background:var(--fg);color:var(--ink);padding:8px;border-radius:4px;transform:rotate(-3deg);font-weight:600;font-size:13px}
+.pol:nth-child(even){transform:rotate(3deg)}
+.pol div{aspect-ratio:1;display:grid;place-items:center;background:var(--dim);margin-bottom:6px}
+.hearts{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:100%}
+.hearts button{padding:10px 0;border-radius:14px}
+.hearts button.on{background:var(--gold)}
+.stack{display:flex;flex-direction:column;gap:10px;width:100%}
+label{display:flex;gap:12px;text-align:left;align-items:center}
+input{width:20px;height:20px;flex:none;accent-color:var(--rose)}
+#field{position:relative;height:300px;overflow:hidden;touch-action:manipulation}
+#field button{position:absolute;background:none;font-size:32px;padding:6px;color:var(--rose)}
+.row{display:flex;gap:14px;justify-content:center;align-items:center;min-height:130px;position:relative;width:100%}
+#no{background:var(--dim);transition:transform .2s}
+.spark{position:fixed;width:8px;height:8px;border-radius:50%;pointer-events:none;animation:boom 1.2s ease-out forwards}
+@keyframes boom{to{transform:translate(var(--x),var(--y));opacity:0}}
+/* anime layer */
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero{display:flex;align-items:center;gap:8px;justify-content:center;width:100%}
+.chibi{width:130px;flex:none;animation:bob 1.6s ease-in-out infinite;filter:drop-shadow(0 0 14px #ff6f9188)}
+.chibi .eyes{transform-origin:60px 70px;animation:blink 3.2s infinite}
+.say{background:var(--fg);color:var(--ink);font-weight:800;font-size:14px;border-radius:50%/40%;padding:14px 16px;animation:pop .6s .35s cubic-bezier(.2,2,.4,1) both}
+@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes pop{from{transform:scale(0) rotate(-20deg)}}
+section>*{animation:rise .6s cubic-bezier(.2,1.7,.4,1) backwards}
+section>:nth-child(2){animation-delay:.1s}section>:nth-child(3){animation-delay:.2s}section>:nth-child(4){animation-delay:.3s}section>:nth-child(n+5){animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.7)}}
+#fx{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:5;overflow:hidden;opacity:0}
+#fx.go{animation:flash .8s ease-out}
+#fx::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(var(--fg) 0 1deg,transparent 1deg 7deg);-webkit-mask:radial-gradient(circle,transparent 15%,#000 55%);mask:radial-gradient(circle,transparent 15%,#000 55%)}
+#fx.go::before{animation:spin .8s steps(8)}
+#fx b{position:relative;font:52px Pacifico,cursive;color:var(--gold);-webkit-text-stroke:2px var(--ink);transform:rotate(-8deg)}
+#fx.go b{animation:slam .8s cubic-bezier(.2,2,.4,1)}
+@keyframes flash{0%,70%{opacity:1}100%{opacity:0}}
+@keyframes spin{to{transform:rotate(25deg)}}
+@keyframes slam{from{transform:scale(4) rotate(15deg)}}
+.slash{position:absolute;left:-30%;top:48%;width:160%;height:7px;background:var(--fg);box-shadow:0 0 24px 8px var(--gold);z-index:2;animation:slash .5s ease-out forwards}
+@keyframes slash{from{transform:rotate(-65deg) scaleX(0)}60%{transform:rotate(-65deg) scaleX(1)}to{transform:rotate(-65deg) scaleY(0)}}
+main.shake{animation:shake .5s}
+@keyframes shake{20%,60%{transform:translate(-12px,6px)}40%,80%{transform:translate(12px,-6px)}}
+h1,h2{text-shadow:0 0 18px #ff6f91}
+button:active{transform:scale(.88)}
+@media (prefers-reduced-motion:reduce){#petals,#fx{display:none}*{animation-duration:.01s!important;transition:none!important}}
+</style>
+
+<style id="premium-upgrade">
+:root{--bg:#100817;--card:#21102c;--fg:#fff1f5;--dim:#c5a9c9;--rose:#ff3158;--gold:#ffb3c1;--ink:#210611;--red:#ff174d;--violet:#6e238c}
+*{box-sizing:border-box}
+html{min-height:100%;background:#100817;scroll-behavior:smooth}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% -12%,#59205f 0%,#24102f 36%,#100817 76%) fixed;color:var(--fg);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.22;background-image:radial-gradient(#ff5678 1px,transparent 1px),radial-gradient(#b76bff 1px,transparent 1px);background-size:47px 47px,73px 73px;background-position:0 0,23px 31px}
+#petals{z-index:1;opacity:.75}main{position:relative;z-index:2;max-width:470px;padding-top:24px;padding-bottom:56px}
+#dots{display:inline-flex;align-items:center;justify-content:center;min-width:82px;padding:6px 15px;margin:0 auto 17px;border:1px solid #ff456b55;border-radius:99px;background:#1a0c24cc;color:#ffd2dc;letter-spacing:1.4px;font-size:11px;font-weight:800;box-shadow:0 0 22px #ff174d20}
+section{gap:19px;min-height:72vh;padding:18px 15px 24px;border:1px solid #ff527333;border-radius:28px;background:linear-gradient(155deg,#32163dbb,#180d22ed 58%,#260e25dd);box-shadow:0 22px 70px #0008,inset 0 1px #ffffff12;backdrop-filter:blur(12px)}
+h1,h2{color:#ffd2dc;text-shadow:0 0 10px #ff174d88,0 0 28px #ff174d44;letter-spacing:.2px}
+h1{font-size:clamp(29px,8vw,39px)}h2{font-size:clamp(24px,6vw,31px)}
+p{line-height:1.75}.dim,small{color:#c8a9cf}
+button{position:relative;overflow:hidden;min-height:46px;padding:12px 23px;border:1px solid #ff9aaf66;border-radius:999px;background:linear-gradient(135deg,#ff4568,#d90d42 75%);color:white;font-weight:800;letter-spacing:.15px;box-shadow:0 7px 22px #ff174d35,inset 0 1px #ffffff55;transition:transform .2s,filter .2s,box-shadow .2s}
+button:active{transform:scale(.95);filter:brightness(1.12)}button:focus-visible{outline:3px solid #ffd0dc;outline-offset:3px}
+button:disabled{filter:grayscale(.5);box-shadow:none}
+.box{border:1px solid #ff527344;border-radius:20px;background:linear-gradient(145deg,#351940dd,#21102ddd);box-shadow:0 12px 28px #0004,inset 0 1px #ffffff0d;text-align:left}
+.stack{gap:12px}.stack .box{transition:transform .2s,border-color .2s}.stack .box:active{transform:scale(.985);border-color:#ff5273}
+.hero{gap:12px}.chibi{width:clamp(105px,32vw,135px);filter:drop-shadow(0 0 12px #ff315888)}
+.say{background:linear-gradient(135deg,#fff0f5,#ffc4d2);border:1px solid white;color:#5c102d;box-shadow:0 8px 24px #ff315833}
+.ph{border:1px dashed #ff7996;background:linear-gradient(145deg,#28102f,#160b20);color:#e8b6c8}
+.video{border-radius:20px;box-shadow:0 14px 35px #0005}
+.gal{gap:13px}.pol{border:1px solid #ff9eb5;background:linear-gradient(145deg,#fff1f5,#ffd4df);color:#481126;border-radius:12px;padding:9px;box-shadow:0 10px 22px #0005}.pol div{border-radius:7px;background:linear-gradient(145deg,#4b2457,#a52a55);color:#ffe3eb;min-height:110px}
+.hearts button{background:linear-gradient(145deg,#4b1741,#85163e);border:1px solid #ff557b;color:#ff91aa}.hearts button.on{background:linear-gradient(145deg,#ffb4c5,#ff3158);color:#4b0922}
+#field{border:1px solid #ff527355;border-radius:20px;background:radial-gradient(circle at center,#4a1644,#1a0c25 72%);box-shadow:inset 0 0 35px #ff174d18}
+#field button{background:transparent;border:0;box-shadow:none;color:#ff5578;text-shadow:0 0 15px #ff174d}
+#no{background:linear-gradient(135deg,#6d526f,#38233f);color:#fff;border-color:#c49ac9}
+.cake{filter:drop-shadow(0 15px 18px #0007)}.t1{background:linear-gradient(#fff0f5 22%,#e52c59 22%);box-shadow:inset 0 0 0 2px #ffffff55}.t2{background:linear-gradient(#fff0f5 25%,#b91d52 25%);box-shadow:inset 0 0 0 2px #ffffff55}
+.candle{box-shadow:none;background:transparent}.candle:active{transform:none}
+#fx b{color:#ffb3c1;-webkit-text-stroke:1px #5b0b2a;text-shadow:0 0 25px #ff174d}
+.spark{z-index:8;box-shadow:0 0 12px currentColor}
+#back{align-self:flex-start;min-height:36px;padding:7px 15px;margin-bottom:0;background:#2a1735;border:1px solid #bd719b88;color:#f8dce8;box-shadow:none;font-size:13px}
+#progress{width:100%;height:4px;margin:0 0 4px;border-radius:9px;background:#ffffff17;overflow:hidden}
+#progress span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#9d35bd,#ff3158);box-shadow:0 0 12px #ff3158;transition:width .35s}
+@media(max-width:360px){section{padding:15px 11px}.hero{gap:5px}.say{font-size:12px;padding:11px}.cake{transform:scale(.9);margin-block:-5px}}
+@media(prefers-reduced-motion:reduce){body:before{display:none}*{scroll-behavior:auto!important}}
+
+/* Personal photos and video */
+.video-frame{width:100%;max-width:320px;aspect-ratio:9/14;display:block;object-fit:cover;border-radius:20px;border:1px solid #ff6c8d88;background:#12091b;box-shadow:0 14px 35px #0008,0 0 24px #ff174d22}
+.video-caption{font-size:12px;color:#d9b9cf}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.pol{min-width:0;cursor:pointer;transition:transform .22s,box-shadow .22s}
+.pol:active{transform:scale(.97) rotate(0)}
+.pol img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#28102f}.pol img:not([src]){visibility:hidden}
+.pol .caption{padding:7px 2px 2px;text-align:center;font-weight:800}
+#photo-viewer{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:18px;background:#08040deF;backdrop-filter:blur(10px)}
+#photo-viewer.open{display:grid}
+#photo-viewer img{max-width:min(92vw,520px);max-height:78vh;object-fit:contain;border:1px solid #ff7898;border-radius:16px;box-shadow:0 0 45px #ff174d55}
+#photo-viewer button{position:absolute;top:max(18px,env(safe-area-inset-top));right:18px}
+</style>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<div id="fx" aria-hidden="true"><b></b></div>
+<div id="photo-viewer" aria-label="Photo preview"><button id="close-photo" type="button" aria-label="Close photo">✕</button><img alt="Memory photo"></div>
+<main>
+<div id="dots"></div>
+<div id="app" aria-live="polite"></div>
+</main>
+<script>
+const app=document.getElementById('app'),$=s=>app.querySelector(s),$$=s=>[...app.querySelectorAll(s)];
+let n=0,timer;
+const next=(t='Aage chalo ➜',off)=>`<button id="next" ${off?'disabled':''}>${t}</button>`;
+const pages=[
+[()=>`<h1>Happy New Year, Wifey</h1><p>Teeno mombattiyon par tap karke bujhao 🕯️</p>
+<div class="cake" id="cake">${['l','r'].map(s=>`<div class="half ${s}"><div class="tier t1"></div><div class="tier t2"></div>${[70,108,146].map((x,i)=>`<button class="candle" data-i="${i}" style="left:${x}px" aria-label="Mombatti ${i+1}"><i></i></button>`).join('')}</div>`).join('')}</div>
+<p class="dim">Aur haan, ek wish bhi maangna ✨</p>`,
+()=>{const out=new Set;$$('.candle').forEach(c=>c.onclick=()=>{out.add(c.dataset.i);$$(`[data-i="${c.dataset.i}"]`).forEach(x=>{x.classList.add('out');x.disabled=true});if(out.size==3){setTimeout(()=>{const c=$('#cake'),m=document.querySelector('main');c.insertAdjacentHTML('beforeend','<div class="slash"></div>');setTimeout(()=>{c.classList.add('broken');m.classList.add('shake');boom();setTimeout(()=>m.classList.remove('shake'),500)},300)},800);timer=setTimeout(()=>go(1),2600)}})}],
+
+[()=>`<h2>Lawania, I'm sorry 🥺</h2><video class="video-frame" controls playsinline preload="metadata" poster="Snapchat-1531613918.jpg"><source src="Snapchat-1025750027.mp4" type="video/mp4">Aapka browser video play nahi kar pa raha.</video><p class="video-caption">Meri taraf se ek chhota sa message ❤️</p>
+<p>Is saal maine tumhe rulaya. Apni har galti ke liye dil se sorry.</p>${next()}`],
+
+[()=>`<h2>Maaf kar diya?</h2><p id="msg">Soch samajh kar jawab dena, wifey</p><div class="row"><button id="yes">Haan ❤️</button><button id="no">Nahi 😤</button></div>`,
+()=>{let k=0;const no=$('#no'),run=()=>{k++;no.style.transform=`translate(${k%2?-90:20}px,${[55,-50,45,-40][k%4]}px)`;$('#msg').textContent=['Arre pakdo to sahi 😜','Ye button kaam nahi karta','Daant lo, par maaf kar do','Haan wala button bahut accha hai'][k%4]};no.onpointerenter=run;no.onclick=run;
+$('#yes').onclick=()=>{boom();$('.hero').outerHTML=hero('love','Yayyy! 💖');$('.row').innerHTML=next('Yayy! Aage chalo ➜');$('#msg').textContent='Thank you meri jaan 🥹';wire()}}],
+
+[()=>`<h2>Humari kahani</h2><div class="stack">
+<div class="box"><b>Online mulaqat 📱</b><p>Ek screen, ek message, aur kahani shuru.</p></div>
+<div class="box"><b>13 November 2026 💍</b><p>Jis din tum officially meri hui.</p></div>
+<div class="box"><b>New Year 2027 🎆</b><p>Humara pehla naya saal saath.</p></div>
+<div class="box"><b>Ek din... 🤝</b><p>Pehli real mulaqat. Abhi baaki hai.</p></div></div>${next()}`],
+
+[()=>`<h2>Humari yaadein</h2><p class="dim">Har photo mein ek alag si yaad hai 💗</p><div class="gal">${[['Snapchat-1531613918.jpg','Meri wifey'],['Snapchat-132161883.jpg','Wo pyari smile'],['Snapchat-76443071.jpg','Ek khaas yaad'],['Snapchat-845155939.jpg','Always you ❤️']].map(([src,c])=>`<div class="pol" data-photo="${src}" role="button" tabindex="0" aria-label="Open ${c}"><img src="${src}" alt="${c}" loading="lazy"><div class="caption">${c}</div></div>`).join('')}</div>${next()}`,
+()=>{$$('.pol').forEach(card=>{const open=()=>{const viewer=document.getElementById('photo-viewer');viewer.querySelector('img').src=card.dataset.photo;viewer.classList.add('open')};card.onclick=open;card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}}})}],
+
+[()=>`<h2>10 cheezein jo pasand hain</h2><p>Har dil par tap karo</p><div class="hearts">${Array.from({length:10},(_,i)=>`<button aria-label="Dil ${i+1}">♥</button>`).join('')}</div><div class="box" id="why">Pehla dil kholo 💌</div>${next()}`,
+()=>{const r=['Tumhari cute harkatein','Jab tum mujhe daant ti ho','Tumhari shararatein','Tumhara gussa, jo pyara lagta hai','Tumhara mera khayal rakhna','Tumse baat karke din ban jana','Tumhara nakhra','Door reh kar bhi paas lagna','Tumhari hansi wale messages','Tum, bas tum ❤️'];$$('.hearts button').forEach((b,i)=>b.onclick=()=>{b.classList.add('on');$('#why').textContent=`${i+1}. ${r[i]}`})}],
+
+[()=>`<h2>Open when...</h2><div class="stack">${['Udaas ho 😔','Mujhse gussa ho 😠','Meri yaad aaye 🥺'].map(t=>`<button>${t}</button>`).join('')}</div><div class="box" id="letter">Jaisa mood ho, wo letter kholo</div>${next()}`,
+()=>{const l=['Wifey, udaas mat ho. Mujhe batao kya hua, main sununga.','Jitna daantna hai daant lo. Bas baat band mat karna.','Main bhi tumhe yaad kar raha hoon. Ek message bhej do.'];$$('.stack button').forEach((b,i)=>b.onclick=()=>$('#letter').textContent=l[i])}],
+
+[()=>`<h2>2027 ke promises</h2><p>Har promise par tick karo</p><div class="stack">${['Gussa hoga to bhi izzat se baat karunga','Tumhari baat poori sununga','Galti hui to maanunga aur sudharunga','Busy hua to pehle bata dunga','Tumhe hansane ki roz koshish karunga'].map(t=>`<label class="box"><input type="checkbox">${t}</label>`).join('')}</div>${next('Promises qubool ➜',true)}`,
+()=>$$('input').forEach(i=>i.onchange=()=>$('#next').disabled=!$$('input').every(x=>x.checked))],
+
+[()=>`<h2>Mere dil pakdo</h2><p id="score">0 / 10</p><div class="box" id="field"></div><div id="after">${next('Game skip karo')}</div>`,
+()=>{let s=0;const f=$('#field');const add=()=>{const h=document.createElement('button');h.textContent='♥';h.setAttribute('aria-label','Dil pakdo');h.style.left=Math.random()*80+'%';h.style.top=Math.random()*80+'%';h.onclick=()=>{h.remove();$('#score').textContent=`${++s} / 10`;if(s==10){clearInterval(timer);f.innerHTML='<h2>Secret message</h2><p>Mera dil to pehle hi tumhare paas hai, wifey ❤️</p>';$('#next').textContent='Last page ➜'}};f.append(h);setTimeout(()=>h.remove(),1800)};add();timer=setInterval(add,650)}],
+
+[()=>`<h1>Happy New Year 2027<br>Wifey ❤️</h1><div class="box"><p>Lawania, abhi hum mile nahi, phir bhi tum mere din ka sabse khaas hissa ho. Is naye saal mein kam rulaunga, zyada hansaunga. I love you.</p></div><button id="fire">Fireworks 🎆</button><button id="again">Dobara dekho</button>`,
+()=>{boom();timer=setInterval(boom,1400);$('#fire').onclick=boom;$('#again').onclick=()=>go(0)}]
+];
+function boom(){const x=15+Math.random()*70,y=10+Math.random()*45;for(let i=0;i<28;i++){const p=document.createElement('span'),a=i/28*6.283,d=60+Math.random()*60;p.className='spark';p.style.cssText=`left:${x}%;top:${y}%;background:${['var(--gold)','var(--rose)','var(--fg)'][i%3]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d}px`;document.body.append(p);setTimeout(()=>p.remove(),1300)}}
+function wire(){const b=$('#next');if(b)b.onclick=()=>go(n+1)}
+// original chibi girl, drawn in SVG; mood changes eyes and mouth
+function chibi(m){const eye=x=>m=='love'?`<text x="${x}" y="79" font-size="26" text-anchor="middle" fill="#e8336d">♥</text>`:`<ellipse cx="${x}" cy="70" rx="9" ry="12" fill="#35102b"/><ellipse cx="${x}" cy="74" rx="6" ry="6" fill="#9b5cff"/><circle cx="${x+3}" cy="65" r="4" fill="#fff"/><circle cx="${x-3}" cy="75" r="2" fill="#fff"/>`;
+const mouth={happy:'<path d="M51 88q9 12 18 0z" fill="#c2335f"/>',love:'<path d="M49 87q11 16 22 0z" fill="#c2335f"/>',sad:'<path d="M52 93q8-8 16 0" stroke="#c2335f" stroke-width="3" fill="none"/>',angry:'<path d="M52 92l4-4 4 4 4-4 4 4" stroke="#c2335f" stroke-width="3" fill="none"/>'}[m];
+return `<svg class="chibi" viewBox="0 0 120 130" aria-hidden="true"><circle cx="15" cy="78" r="14" fill="#6b3fa0"/><circle cx="105" cy="78" r="14" fill="#6b3fa0"/><circle cx="60" cy="60" r="52" fill="#6b3fa0"/><path d="M38 130q2-28 22-28t22 28z" fill="#ff6f91"/><ellipse cx="60" cy="69" rx="40" ry="37" fill="#ffe0cf"/><path d="M18 62Q18 18 60 16t42 46Q88 56 80 38Q74 56 58 54Q62 48 62 40Q46 60 18 62z" fill="#8754c4"/><g class="eyes">${eye(43)}${eye(77)}</g><ellipse cx="31" cy="85" rx="7" ry="4" fill="#ff8fa8"/><ellipse cx="89" cy="85" rx="7" ry="4" fill="#ff8fa8"/>${mouth}${m=='angry'?'<path d="M33 52l18 7M87 52l-18 7" stroke="#35102b" stroke-width="4"/>':''}${m=='sad'?'<path d="M34 82q-7 12 0 14t0-14M86 82q-7 12 0 14t0-14" fill="#7fd4ff"/>':''}<path d="M92 24l-14-9v18zm0 0l14-9v18z" fill="#ffcd6b"/></svg>`}
+const hero=(m,t)=>`<div class="hero">${chibi(m)}<div class="say">${t}</div></div>`;
+const moods=[['happy','Wish maango!'],['sad','Gomen... sorry 🥺'],['sad','Please maan jao'],['happy','Humari story!'],['love','Kawaii yaadein'],['love','Doki doki 💓'],['happy','Secret letters'],['happy','Pakka promise!'],['angry','Pakdo warna daant!'],['love','I love you!']];
+const words=['Yay!','Doki!','Please!','Flashback!','Kira kira!','Kyun!','Shhh...','Promise!','Fight!','Omedeto!'];
+function go(i){const oldVideo=app.querySelector('video');if(oldVideo)oldVideo.pause();clearInterval(timer);clearTimeout(timer);n=Math.max(0,Math.min(pages.length-1,i));app.innerHTML=`<section><div id="progress"><span style="width:${(n+1)/pages.length*100}%"></span></div>${n>0?'<button id="back" type="button">← Back</button>':''}${hero(...moods[n])}${pages[n][0]()}</section>`;
+const back=$('#back');if(back)back.onclick=()=>go(n-1);
+const fx=document.getElementById('fx');fx.querySelector('b').textContent=words[n];fx.classList.remove('go');void fx.offsetWidth;fx.classList.add('go');document.getElementById('dots').textContent=`${n+1} / ${pages.length}`;wire();pages[n][1]?.();scrollTo({top:0,behavior:'smooth'})}
+go(0);
+const photoViewer=document.getElementById('photo-viewer');document.getElementById('close-photo').onclick=()=>photoViewer.classList.remove('open');photoViewer.onclick=e=>{if(e.target===photoViewer)photoViewer.classList.remove('open')};document.addEventListener('keydown',e=>{if(e.key==='Escape')photoViewer.classList.remove('open')});
+// falling sakura petals
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=document.getElementById('petals'),g=c.getContext('2d'),size=()=>{c.width=innerWidth;c.height=innerHeight};size();addEventListener('resize',size);
+const P=Array.from({length:30},()=>({x:Math.random(),y:Math.random(),r:4+Math.random()*6,v:.0008+Math.random()*.0018,a:Math.random()*6}));
+(function draw(){g.clearRect(0,0,c.width,c.height);for(const p of P){p.y=(p.y+p.v)%1;p.a+=.02;g.save();g.translate(p.x*c.width+Math.sin(p.a)*30,p.y*c.height);g.rotate(p.a);g.fillStyle='rgba(255,65,100,.72)';g.beginPath();g.ellipse(0,0,p.r,p.r*.55,0,0,7);g.fill();g.restore()}requestAnimationFrame(draw)})()})();
+</script>
+
+</body></html>
